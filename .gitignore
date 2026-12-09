@@ -1,0 +1,20 @@
+# Compiled files
+bin/
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Temporary
+sources.txt
+
+# OS files
+Thumbs.db
+.DS_Store
